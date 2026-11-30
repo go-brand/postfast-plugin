@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "post-fast",
-  "version": "0.2.1",
+  "name": "postfast-social",
+  "version": "0.2.2",
   "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Instagram, Threads, Bluesky, TikTok, YouTube and more. Postfast shows the exact post, channels and time before anything goes public.",
   "author": {
     "name": "Postfast",

@@ -8,14 +8,14 @@ Claude Code:
 
 ```sh
 claude plugin marketplace add go-brand/postfast-plugin
-claude plugin install post-fast@postfast
+claude plugin install postfast-social@postfast
 ```
 
 Codex:
 
 ```sh
 codex plugin marketplace add go-brand/postfast-plugin
-codex plugin add post-fast@postfast
+codex plugin add postfast-social@postfast
 ```
 
 Then sign in to Postfast when your assistant asks and choose a workspace. See [post-fast/README.md](post-fast/README.md) for what you can ask, staying signed in and privacy.

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "post-fast": {
+    "postfast": {
       "type": "streamable-http",
       "url": "https://api.post.fast/mcp",
       "extensions": {

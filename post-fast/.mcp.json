@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "post-fast": {
+    "postfast": {
       "type": "http",
       "url": "https://api.post.fast/mcp"
     }

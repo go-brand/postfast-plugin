@@ -19,16 +19,16 @@ When you open a post, the Postfast post editor appears right in the chat: channe
 
 ```sh
 claude plugin marketplace add go-brand/postfast-plugin
-claude plugin install post-fast@postfast
+claude plugin install postfast-social@postfast
 ```
 
-Start a new session, run `/mcp`, choose **plugin:post-fast:post-fast** and sign in. You pick one Postfast workspace for the connection.
+Start a new session, run `/mcp`, choose **plugin:postfast-social:postfast** and sign in. You pick one Postfast workspace for the connection.
 
 ### Codex
 
 ```sh
 codex plugin marketplace add go-brand/postfast-plugin
-codex plugin add post-fast@postfast
+codex plugin add postfast-social@postfast
 ```
 
 In the Codex app, open **Plugins**, choose **Postfast** and sign in.
@@ -56,7 +56,7 @@ Postfast sees only the workspace you connect. Your assistant never handles your 
 To point the plugin at another deployment, such as a local server:
 
 ```sh
-node plugins/post-fast/configure.mjs https://YOUR_POST_FAST_SERVER/mcp
+node plugins/configure.mjs https://YOUR_POST_FAST_SERVER/mcp
 ```
 
 It rewrites `mcp.json` (portable format) and `.mcp.json` (Claude Code and Codex). It refuses embedded credentials and plain HTTP to anything but loopback. For a one-off Claude Code session, run `claude --plugin-dir ./plugins/post-fast`. The plugin's source lives in the Postfast monorepo under `plugins/`; [go-brand/postfast-plugin](https://github.com/go-brand/postfast-plugin) is the published copy.

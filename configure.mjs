@@ -17,10 +17,10 @@ if (
     'Pass an HTTPS /mcp endpoint (HTTP only for loopback); no credentials, query or fragment.'
   );
 }
-for (const file of ['.mcp.json', 'mcp.json']) {
+for (const file of ['post-fast/.mcp.json', 'post-fast/mcp.json']) {
   const path = new URL(file, import.meta.url);
   const config = JSON.parse(await readFile(path, 'utf8'));
-  config.mcpServers['post-fast'].url = url.href;
+  config.mcpServers.postfast.url = url.href;
   await writeFile(path, `${JSON.stringify(config, null, 2)}\n`);
 }
 console.log(`Postfast endpoint configured: ${url.origin}/mcp`);

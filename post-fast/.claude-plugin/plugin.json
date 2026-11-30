@@ -1,7 +1,7 @@
 {
-  "name": "post-fast",
+  "name": "postfast-social",
   "displayName": "Postfast",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Instagram, Threads, Bluesky, TikTok, YouTube and more. Postfast shows the exact post, channels and time before anything goes public.",
   "author": {
     "name": "Postfast",
@@ -21,7 +21,7 @@
     "tiktok",
     "youtube"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://post.fast/agents/claude-code",
   "privacyPolicyUrl": "https://post.fast/privacy",
   "termsOfServiceUrl": "https://post.fast/terms",
