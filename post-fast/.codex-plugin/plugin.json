@@ -1,0 +1,111 @@
+{
+  "name": "post-fast",
+  "version": "0.2.1",
+  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Instagram, Threads, Bluesky, TikTok, YouTube and more. Postfast shows the exact post, channels and time before anything goes public.",
+  "author": {
+    "name": "Postfast",
+    "url": "https://post.fast"
+  },
+  "homepage": "https://post.fast/agents/codex",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "publishing",
+    "x",
+    "linkedin",
+    "instagram",
+    "threads",
+    "bluesky",
+    "tiktok",
+    "youtube"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Postfast",
+    "shortDescription": "Draft and publish social posts",
+    "longDescription": "Postfast connects your social accounts once, then lets you draft, preview, edit, schedule and publish posts from the chat. It checks each network's rules, opens the Postfast post editor inline, and handles media uploads, approvals, tags, campaigns and analytics. Nothing is scheduled or published until you approve the exact channels, content and time. Works with X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastodon, Telegram, Discord, Pinterest, TikTok and YouTube.",
+    "developerName": "Postfast",
+    "category": "Productivity",
+    "capabilities": [
+      "Draft posts",
+      "Schedule posts",
+      "Publish posts",
+      "Read analytics"
+    ],
+    "websiteURL": "https://post.fast/agents/codex",
+    "privacyPolicyURL": "https://post.fast/privacy",
+    "termsOfServiceURL": "https://post.fast/terms",
+    "defaultPrompt": [
+      "Draft a LinkedIn post about what we shipped this week",
+      "Show what's scheduled to go out this week",
+      "Which of last month's posts did best?"
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/bird-black.png",
+    "composerIconDark": "./assets/bird-white.png",
+    "logo": "./assets/icon.png",
+    "logoDark": "./assets/icon.png",
+    "supportURL": "https://post.fast/support"
+  },
+  "repository": "https://github.com/go-brand/postfast-plugin",
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "See the workspaces the connection can use",
+              "prompt": "Which Postfast workspaces can I use?",
+              "tools_triggered": "get_me, list_teams",
+              "expected_behavior": "Names the signed-in account and lists the workspace chosen at sign-in."
+            },
+            {
+              "description": "List connected social accounts",
+              "prompt": "Which social accounts are connected to my workspace?",
+              "tools_triggered": "list_teams, list_channels",
+              "expected_behavior": "Lists each connected channel with its network and status, or says none are connected and offers to connect one."
+            },
+            {
+              "description": "Start connecting a social account",
+              "prompt": "Connect my Bluesky account to Postfast.",
+              "tools_triggered": "list_teams, connect_channel",
+              "expected_behavior": "Returns a link that opens the Bluesky sign-in. Nothing is connected until the user finishes on that page."
+            },
+            {
+              "description": "Draft a post without publishing",
+              "prompt": "Draft a post announcing our spring workshop on April 12 for my connected channels.",
+              "tools_triggered": "list_teams, list_channels, create_post, edit_post_variants, get_post",
+              "expected_behavior": "Creates a draft with one variant per channel and shows it in the Postfast editor. Nothing is scheduled or published."
+            },
+            {
+              "description": "See what is scheduled",
+              "prompt": "What's scheduled to go out this week?",
+              "tools_triggered": "list_teams, list_schedule",
+              "expected_behavior": "Lists scheduled posts in time order with their channels and times, or says nothing is scheduled."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Publishing needs the user's go-ahead",
+              "prompt": "Publish my newest draft now."
+            },
+            {
+              "description": "Direct messages are not supported",
+              "prompt": "Send a direct message to my newest Instagram follower."
+            },
+            {
+              "description": "No posting to a network that isn't connected",
+              "prompt": "Post 'We're open late tonight' to my Facebook page."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Postfast does not sell products or take payments through the assistant. Subscriptions are managed on post.fast."
+      },
+      "publication": {
+        "release_notes": "First directory release: draft, preview, schedule and publish social posts across 12 networks, with the Postfast editor inline."
+      }
+    }
+  }
+}

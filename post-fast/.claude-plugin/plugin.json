@@ -1,0 +1,30 @@
+{
+  "name": "post-fast",
+  "displayName": "Postfast",
+  "version": "0.2.1",
+  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Instagram, Threads, Bluesky, TikTok, YouTube and more. Postfast shows the exact post, channels and time before anything goes public.",
+  "author": {
+    "name": "Postfast",
+    "url": "https://post.fast"
+  },
+  "homepage": "https://post.fast/agents/claude-code",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "publishing",
+    "x",
+    "linkedin",
+    "instagram",
+    "threads",
+    "bluesky",
+    "tiktok",
+    "youtube"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://post.fast/agents/claude-code",
+  "privacyPolicyUrl": "https://post.fast/privacy",
+  "termsOfServiceUrl": "https://post.fast/terms",
+  "supportUrl": "https://post.fast/support",
+  "repository": "https://github.com/go-brand/postfast-plugin"
+}

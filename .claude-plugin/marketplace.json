@@ -1,0 +1,16 @@
+{
+  "name": "postfast",
+  "description": "Postfast for Claude and Codex: draft, schedule and publish social posts.",
+  "owner": {
+    "name": "Postfast",
+    "url": "https://post.fast"
+  },
+  "plugins": [
+    {
+      "name": "post-fast",
+      "source": "./post-fast",
+      "description": "Draft, schedule and publish social posts with Postfast",
+      "category": "productivity"
+    }
+  ]
+}
