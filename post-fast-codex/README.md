@@ -13,6 +13,18 @@ Postfast publishes to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastod
 
 When you open a post, the Postfast post editor appears right in the chat: channels, captions, media, previews, comments and the Schedule and Publish buttons work as they do on post.fast.
 
+## What Postfast can do for you
+
+In the workspace you connect, your assistant can:
+
+- **Publish:** put posts on your connected social accounts right away, schedule them, repeat them, move them or take them off the schedule.
+- **Send:** where auto-replies are available, set up rules that send private Instagram messages to people who comment. It can also ask teammates to review a post, comment on posts, and send a problem report to the Postfast team.
+- **Change:** write and edit posts and notes, upload media, approve a post when you are its reviewer, and manage reviewers, collaborators, campaigns, tags, channel groups and posting goals.
+- **Delete:** remove posts, comments, campaigns, tags and channel groups in Postfast.
+- **Connect:** start adding a social account. You approve it yourself on that network's page.
+
+It can't make payments or change who belongs to your workspace.
+
 ## Get started
 
 Add Postfast from the plugin directory in Claude, or from **Plugins** in Codex. Sign in when your assistant asks, and pick the Postfast workspace to use.
