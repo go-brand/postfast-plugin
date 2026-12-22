@@ -1,0 +1,20 @@
+{
+  "name": "postfast",
+  "interface": {
+    "displayName": "Postfast"
+  },
+  "plugins": [
+    {
+      "name": "postfast-social",
+      "source": {
+        "source": "local",
+        "path": "./post-fast-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

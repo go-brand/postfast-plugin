@@ -1,8 +1,8 @@
 # Postfast
 
-Draft, preview, schedule and publish social posts from Claude and Codex. Postfast holds your connected social accounts, checks each network's rules, and publishes at the time you choose. Nothing is scheduled or published until you approve the exact channels, content and time.
+Draft, preview, schedule and publish social posts from Claude and Codex. Postfast holds your connected social accounts, checks each network's rules, and publishes at the time you choose. You see the exact channels, content and time before anything goes public, and in apps that support confirmation prompts Postfast asks you to confirm before it schedules or publishes.
 
-Postfast publishes to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastodon, Telegram, Discord, Pinterest, TikTok and YouTube. You need a Postfast account at [post.fast](https://post.fast); every plan starts with a 7-day free trial.
+Postfast publishes to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastodon, TikTok, Pinterest, Telegram, Discord, Google Business Profile and YouTube (YouTube uploads stay private until Google's audit passes). You need a Postfast account at [post.fast](https://post.fast); every plan starts with a 7-day free trial.
 
 ## What you can ask
 
@@ -50,17 +50,3 @@ Write to [hello@post.fast](mailto:hello@post.fast) or read [post.fast/support](h
 ## Privacy
 
 Postfast sees only the workspace you connect. Your assistant never handles your social account passwords or tokens. Read the [privacy policy](https://post.fast/privacy) and [terms](https://post.fast/terms).
-
-## Development
-
-To point the plugin at another deployment, such as a local server:
-
-```sh
-node plugins/configure.mjs https://YOUR_POST_FAST_SERVER/mcp
-```
-
-It rewrites `mcp.json` (portable format) and `.mcp.json` (Claude Code and Codex). It refuses embedded credentials and plain HTTP to anything but loopback. For a one-off Claude Code session, run `claude --plugin-dir ./plugins/post-fast`. The plugin's source lives in the Postfast monorepo under `plugins/`; [go-brand/postfast-plugin](https://github.com/go-brand/postfast-plugin) is the published copy.
-
-The plugin ships three manifests for one plugin: `.claude-plugin/plugin.json` for Claude, `.codex-plugin/plugin.json` for current Codex, and the portable `plugin.json` (Agent Plugins format). Keep their `version` in step and raise it on every release.
-
-Verified hosts: Claude Code, Claude on the web and desktop, Codex and ChatGPT, including sign-in, read-only tools and the inline editor.

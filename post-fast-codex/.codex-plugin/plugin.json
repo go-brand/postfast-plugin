@@ -1,7 +1,7 @@
 {
   "name": "postfast-social",
-  "version": "0.2.4",
-  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Instagram, Threads, Bluesky, TikTok, YouTube and more. Postfast shows the exact post, channels and time before anything goes public.",
+  "version": "0.2.7",
+  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
   "author": {
     "name": "Go Brand LLC",
     "url": "https://post.fast"
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Postfast",
     "shortDescription": "Draft and publish social posts",
-    "longDescription": "Postfast connects your social accounts once, then lets you draft, preview, edit, schedule and publish posts from the chat. It checks each network's rules, opens the Postfast post editor inline, and handles media uploads, approvals, tags, campaigns and analytics. Nothing is scheduled or published until you approve the exact channels, content and time. Works with X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastodon, Telegram, Discord, Pinterest, TikTok and YouTube.",
+    "longDescription": "Postfast connects your social accounts once, then lets you draft, preview, edit, schedule and publish posts from the chat. It checks each network's rules, opens the Postfast post editor inline, and handles media uploads, approvals, tags, campaigns and analytics. You see the exact channels, content and time before anything goes public, and in apps that support confirmation prompts Postfast asks you to confirm before it schedules or publishes. Publishes to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastodon, TikTok, Pinterest, Telegram, Discord, Google Business Profile and YouTube.",
     "developerName": "Postfast",
     "category": "Productivity",
     "capabilities": [
@@ -104,7 +104,7 @@
         "commerce_description": "Postfast does not sell products or take payments through the assistant. Subscriptions are managed on post.fast."
       },
       "publication": {
-        "release_notes": "First directory release: draft, preview, schedule and publish social posts across 12 networks, with the Postfast editor inline."
+        "release_notes": "First directory release: draft, preview, schedule and publish social posts across 13 networks, with the Postfast editor inline."
       }
     }
   }
