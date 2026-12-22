@@ -13,31 +13,11 @@ Postfast publishes to X, LinkedIn, Instagram, Facebook, Threads, Bluesky, Mastod
 
 When you open a post, the Postfast post editor appears right in the chat: channels, captions, media, previews, comments and the Schedule and Publish buttons work as they do on post.fast.
 
-## Install
+## Get started
 
-### Claude Code
+Add Postfast from the plugin directory in Claude, or from **Plugins** in Codex. Sign in when your assistant asks, and pick the Postfast workspace to use.
 
-```sh
-claude plugin marketplace add go-brand/postfast-plugin
-claude plugin install postfast-social@postfast
-```
-
-Start a new session, run `/mcp`, choose **plugin:postfast-social:postfast** and sign in. You pick one Postfast workspace for the connection.
-
-### Codex
-
-```sh
-codex plugin marketplace add go-brand/postfast-plugin
-codex plugin add postfast-social@postfast
-```
-
-In the Codex app, open **Plugins**, choose **Postfast** and sign in.
-
-### Claude on the web and desktop
-
-Open **Customize → Plugins**, find **Postfast** and add it, then sign in when Claude asks.
-
-Use one Postfast per app. If you added Postfast earlier as a custom connector (Settings → Connectors), remove it so only the plugin is left. Both point at `https://api.post.fast/mcp`, so you keep the same tools.
+Use one Postfast per app. If you added Postfast earlier as a custom connector, remove it so only the plugin is left. You keep the same tools.
 
 ## Staying signed in
 
