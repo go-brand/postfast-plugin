@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "postfast-social",
+  "version": "0.2.9",
+  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
+  "author": {
+    "name": "Go Brand LLC",
+    "url": "https://post.fast"
+  },
+  "homepage": "https://post.fast/agents/hermes",
+  "repository": "https://github.com/go-brand/postfast-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "publishing",
+    "x",
+    "linkedin",
+    "instagram",
+    "threads",
+    "bluesky",
+    "tiktok",
+    "youtube"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "postfast": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
