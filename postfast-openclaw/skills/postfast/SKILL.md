@@ -1,6 +1,6 @@
 ---
 name: postfast
-description: Use when working on social posts, drafts, media, channel previews or publishing schedules through Postfast in Codex or Claude.
+description: Use when working on social posts, drafts, media, channel previews or publishing schedules through Postfast.
 ---
 
 # Postfast

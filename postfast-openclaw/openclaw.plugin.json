@@ -1,7 +1,7 @@
 {
   "id": "postfast-social",
   "name": "Postfast Social",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
   "categories": ["sales-marketing"],
   "skills": ["./skills"],

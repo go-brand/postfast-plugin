@@ -8,7 +8,7 @@
       "name": "postfast-social",
       "source": {
         "source": "local",
-        "path": "./post-fast-codex"
+        "path": "./postfast-codex"
       },
       "policy": {
         "installation": "AVAILABLE",

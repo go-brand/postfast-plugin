@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "postfast-social",
-      "source": "./post-fast",
+      "source": "./postfast",
       "description": "Draft, schedule and publish social posts with Postfast",
       "category": "productivity"
     }
