@@ -1,0 +1,16 @@
+{
+  "name": "postfast",
+  "description": "Postfast for Muse Code: draft, schedule and publish social posts.",
+  "owner": {
+    "name": "Postfast",
+    "url": "https://post.fast"
+  },
+  "plugins": [
+    {
+      "name": "postfast-social",
+      "source": "./postfast",
+      "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
+      "category": "productivity"
+    }
+  ]
+}
