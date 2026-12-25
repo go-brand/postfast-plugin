@@ -1,0 +1,28 @@
+{
+  "id": "postfast-social",
+  "name": "Postfast Social",
+  "version": "0.2.9",
+  "description": "Draft, preview, schedule and publish social posts to X, LinkedIn, Bluesky, TikTok, Pinterest, Telegram, Discord and more. Postfast shows the exact post, channels and time before anything goes public.",
+  "categories": ["sales-marketing"],
+  "skills": ["./skills"],
+  "mcpServers": {
+    "postfast": {
+      "url": "https://api.post.fast/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth"
+    }
+  },
+  "recommendedPrompts": [
+    "Draft a LinkedIn post about what we shipped this week",
+    "Show what's scheduled to go out this week",
+    "Which of last month's posts did best?"
+  ],
+  "homepage": "https://post.fast/agents/openclaw",
+  "privacyPolicyUrl": "https://post.fast/privacy",
+  "termsOfServiceUrl": "https://post.fast/terms",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

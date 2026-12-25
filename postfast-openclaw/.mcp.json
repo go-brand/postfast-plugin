@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "postfast": {
+      "url": "https://api.post.fast/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth"
+    }
+  }
+}
