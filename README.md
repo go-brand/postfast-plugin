@@ -18,7 +18,15 @@ codex plugin marketplace add go-brand/postfast-plugin
 codex plugin add postfast-social@postfast
 ```
 
-Then sign in to Postfast when your assistant asks and choose a workspace. See [the plugin's README](post-fast/README.md) for what you can ask, staying signed in and privacy.
+Gemini CLI:
+
+```sh
+gemini extensions install https://github.com/go-brand/postfast-plugin
+```
+
+Then run `/mcp auth postfast` inside Gemini CLI.
+
+In Claude Code and Codex, sign in to Postfast when your assistant asks and choose a workspace. See [the plugin's README](post-fast/README.md) for what you can ask, staying signed in and privacy.
 
 Help: [hello@post.fast](mailto:hello@post.fast) · [post.fast/support](https://post.fast/support)
 
